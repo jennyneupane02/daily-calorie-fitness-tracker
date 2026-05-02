@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Calorie & Fitness Tracker</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- React CDN -->
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Daily Calorie & Fitness Tracker</h1>
+        <p>A simple interactive app to track food, calories, and fitness progress.</p>
+
+        <nav>
+            <button data-page="home">Home</button>
+            <button data-page="guide">Calorie Guide</button>
+            <button data-page="tracker">Fitness Tracker</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="page active-page">
+            <h2>Welcome</h2>
+            <p>
+                This app helps users understand daily calorie intake and fitness balance.
+                It uses single-page navigation, JavaScript, CSS animation, and React state.
+            </p>
+        </section>
+
+        <section id="guide" class="page">
+            <h2>Calorie Guide</h2>
+            <p>Click a food item to see its estimated calories.</p>
+
+            <div class="food-buttons">
+                <button class="food-btn" data-food="Boiled Egg" data-calories="70">Egg</button>
+                <button class="food-btn" data-food="Roti" data-calories="120">Roti</button>
+                <button class="food-btn" data-food="Milk" data-calories="150">Milk</button>
+                <button class="food-btn" data-food="Oats" data-calories="160">Oats</button>
+            </div>
+
+            <p id="food-result">Select a food item.</p>
+        </section>
+
+        <section id="tracker" class="page">
+            <h2>React Fitness Tracker</h2>
+            <div id="app"></div>
+        </section>
+    </main>
+
+    <button id="topBtn">Back to Top</button>
+
+    <script src="script.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7f6;
+    color: #222;
+}
+
+header {
+    background: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+nav button {
+    margin: 8px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    background: white;
+    color: #2e7d32;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+nav button:hover {
+    background: #c8e6c9;
+    transform: scale(1.05);
+}
+
+main {
+    max-width: 800px;
+    margin: auto;
+    padding: 25px;
+}
+
+.page {
+    display: none;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.5s;
+    min-height: 400px;
+}
+
+.active-page {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.food-buttons button,
+.tracker-btn {
+    margin: 8px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    background: #4caf50;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.food-buttons button:hover,
+.tracker-btn:hover {
+    background: #1b5e20;
+}
+
+#food-result {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+.tracker-box {
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.good {
+    background: #e8f5e9;
+}
+
+.warning {
+    background: #ffebee;
+}
+
+.message {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#topBtn {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #2e7d32;
+    color: white;
+    cursor: pointer;
+}
